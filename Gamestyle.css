@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+nav a {
+    display: inline-block;
+    justify-content: center;
+    text-decoration: none;
+    color: rgb(37, 25, 25);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 2px solid #b6b4b4;
+
+    background-color: white;
+    z-index: 1000;
+
+}
+
+nav a:hover {
+    background-color: #e0dfdf;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+nav i {
+    font-size: 1.3em;
+}
+
+
+
+.debut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 10px
+}
+
+/* Fond dynamique */
+body {
+    height: 100vh;
+
+}
+
+/* Carte principale */
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    margin: 90px 10px 10px 10px;
+    width: 360px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: black;
+    animation: apparition 0.6s ease-out;
+
+}
+
+#btnLocalisation {
+    display: none;
+
+}
+
+
+/* Animation d’entrée */
+@keyframes apparition {
+    from {
+        opacity: 0;
+
+    }
+
+    to {
+        opacity: 1;
+
+    }
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+
+/* Bouton */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #00f2fe;
+    background: linear-gradient(90deg, #00f2fe, #4facfe);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.7);
+}
+
+/* Zone résultats */
+#resultat {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Conseils */
+#conseils {
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+    line-height: 1.5;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeteoPrudence</title>
+    <link rel="stylesheet" href="infos.Css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+            <h1><span style="color:#06285a">Méteo</span><span style="color:#CC0000">Prudence</span></h1>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> </a>
+                <a href="#"><i class="fa-solid fa-calendar-day"></i> </a>
+                <a href="#"><i class="fa-solid fa-bell"></i> </a>
+                <a href="infos.html"><i class="fa-solid fa-circle-exclamation"></i> </a>
+                <a href="#"><i class="fa-solid fa-clock-rotate-left"></i> </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <section class="consigne">
+        <h1>Historique des alertes</h1>
+        <div class="historique">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Latitude</th>
+                        <th>Longitude</th>
+                        <th>Date</th>
+                        <th>Source</th>
+                    </tr>
+                </thead>
+                <tbody id="historique-body">
+
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>

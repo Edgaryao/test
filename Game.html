@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeteoPrudence</title>
+    <link rel="stylesheet" href="Gamestyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+            <h1><span style="color:#06285a">Méteo</span><span style="color:#CC0000">Prudence</span></h1>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> </a>
+                <a href="#"><i class="fa-solid fa-calendar-day"></i> </a>
+                <a href="#"><i class="fa-solid fa-bell"></i> </a>
+                <a href="infos.html"><i class="fa-solid fa-circle-exclamation"></i> </a>
+                <a href="historique.html"><i class="fa-solid fa-clock-rotate-left" id="btnHistorique"></i> </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <div class="debut">
+
+        <p>Restez informé des risques climatiques dans votre région et suivez les consignes de sécurité.</p>
+    </div>
+
+    <section class="container">
+        <h1>Zone Méteo</h1>
+
+        <button id="btnLocalisation">Enregistrer cette zone</button>
+        <p class="enregistrer"></p>
+        <div id="loader" style="display:none;">Chargement...</div>
+
+
+        <div id="resultat"></div>
+        <div id="conseils"></div>
+    </section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
